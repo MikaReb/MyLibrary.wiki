@@ -1,4 +1,4 @@
-Privacy Policy and Terms of Service
+# Privacy Policy and Terms of Service
 
 Mika Rebensburg built the My Library app as a Commercial app. This SERVICE is provided by Mika Rebensburg and is intended for use as is.
 
@@ -17,11 +17,11 @@ The app does use third party services that may collect information used to ident
 Link to privacy policy of third party service providers used by the app
 
 Google Play Services
-AdMob
-Firebase Analytics
-Fabric
-Crashlytics
-Log Data
+[AdMob](https://support.google.com/admob/answer/6128543?hl=en)
+[Firebase Analytics](https://firebase.google.com/policies/analytics/)
+[Fabric](https://fabric.io/privacy)
+[Crashlytics](http://try.crashlytics.com/terms/privacy-policy.pdf)
+[Log Data](https://policies.google.com/privacy)
 
 I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
 
