@@ -1,6 +1,7 @@
 # Datenschutzerklärung
 
-
+MeineBibliothek/Bibliothek/Library ist eine von Mika Rebensburg angebotener kommerzielle App.
+Diese Seite dient dazu, den Nutzer über das Sammeln von personenbezogenen Daten beim Nutzen dieser App aufzuklären.
 ### Analytik
 Google Analytics for Firebase
 
