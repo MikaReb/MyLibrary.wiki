@@ -74,6 +74,9 @@ The camera is only used for scanning barcodes and adding book covers. No images 
 
 ### Analytik
 Google Analytics for Firebase
+
+[Firebase Analytics](https://firebase.google.com/policies/analytics/)
+
 Personenbezogene Daten: Anwendung-Ausführungen; Anwendung-Updates; Anzahl der Nutzer; Anzahl der Sitzungen; Betriebssysteme; Cookie; Eindeutige Gerätekennzeichnung für Werbung (Google-Werbe-ID oder IDFA, beispielsweise); erstmalige Starts; Geräteinformationen; In-App-Käufe; Nutzungsdaten; Region; Sitzungsdauer
 
 ### Überwachung der Infrastruktur
